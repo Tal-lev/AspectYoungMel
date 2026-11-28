@@ -1861,6 +1861,72 @@ table.insert(TraitData.AresSpecialBoon.GameStateRequirements, {
 -- Dionaysus
 -- Hades
 
+--Adding Torch boons to Duo boons req
+table.insert(LinkedTraitData.ZeusCoreTraits, "ZeusCastBoonYM")
+table.insert(LinkedTraitData.ZeusBoltTraits, "ZeusCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "ZeusCastBoonYM")
+table.insert(TraitRequirements.ApolloSecondStageCastBoon.OneFromEachSet[2], "ZeusCastBoonYM")
+table.insert(TraitRequirements.LightningVulnerabilityBoon.OneFromEachSet[2], "ZeusCastBoonYM")
+
+table.insert(LinkedTraitData.HeraCoreTraits, "HeraCastBoonYM")
+table.insert(LinkedTraitData.HeraLinkTraits, "HeraCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "HeraCastBoonYM")
+table.insert(TraitRequirements.AllElementalBoon.OneFromEachSet[1], "HeraCastBoonYM")
+table.insert(TraitRequirements.MoneyDamageBoon.OneFromEachSet[1], "HeraCastBoonYM")
+
+OverwriteTableKeys(TraitRequirements.SpawnCastDamageBoonYM, { OneOf = LinkedTraitData.CastTraits, })
+table.insert(TraitRequirements.AllElementalBoon.OneFromEachSet[3], "SpawnCastDamageBoonYM")
+table.insert(TraitRequirements.ManaShieldBoon.OneFromEachSet[1], "SpawnCastDamageBoonYM")
+
+table.insert(LinkedTraitData.PoseidonCoreTraits, "PoseidonCastBoonYM")
+table.insert(LinkedTraitData.PoseidonKnockbackTraits, "PoseidonCastBoonYM")
+table.insert(LinkedTraitData.PoseidonKnockbackAmplifyTraits, "PoseidonCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "PoseidonCastBoonYM")
+table.insert(TraitRequirements.MoneyDamageBoon.OneFromEachSet[2], "PoseidonCastBoonYM")
+
+table.insert(LinkedTraitData.DemeterCoreTraits, "DemeterCastBoonYM")
+table.insert(LinkedTraitData.DemeterRootTraits, "DemeterCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "DemeterCastBoonYM")
+table.insert(TraitRequirements.MaxHealthDamageBoon.OneFromEachSet, "DemeterCastBoonYM")
+
+table.insert(TraitRequirements.StormSpawnBoon.OneFromEachSet[2], "CastNovaBoonYM")
+
+table.insert(LinkedTraitData.ApolloCoreTraits, "ApolloCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "ApolloCastBoonYM")
+table.insert(TraitRequirements.DoubleExManaBoon.OneFromEachSet[2], "ApolloCastBoonYM")
+
+table.insert(LinkedTraitData.ApolloCoreTraits, "ApolloManaBoonYM")
+table.insert(TraitRequirements.DoubleExManaBoon.OneFromEachSet[2], "ApolloManaBoonYM")
+table.insert(TraitRequirements.RaiseDeadBoon.OneFromEachSet[2], "ApolloManaBoonYM")
+
+table.insert(LinkedTraitData.AphroditeCoreTraits, "AphroditeCastBoonYM")
+table.insert(LinkedTraitData.AphroditeWeakTraits, "AphroditeCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "AphroditeCastBoonYM")
+table.insert(TraitRequirements.RandomStatusBoon.OneFromEachSet[2], "AphroditeCastBoonYM")
+table.insert(TraitRequirements.MaxHealthDamageBoon.OneFromEachSet[2], "AphroditeCastBoonYM")
+table.insert(TraitRequirements.AllCloseBoon.OneFromEachSet[2], "AphroditeCastBoonYM")
+
+table.insert(LinkedTraitData.HephaestusCoreTraits, "HephaestusCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "HephaestusCastBoonYM")
+
+table.insert(LinkedTraitData.HestiaCoreTraits, "HestiaCastBoonYM")
+table.insert(LinkedTraitData.HestiaBurnTraits, "HestiaCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "HestiaCastBoonYM")
+table.insert(TraitRequirements.SteamBoon.OneFromEachSet[2], "HestiaCastBoonYM")
+
+OverwriteTableKeys(TraitRequirements.BurnSprintBoonYM, {
+	OneFromEachSet =
+		{
+			LinkedTraitData.HestiaBurnTraits,
+			{ "BurnExplodeBoon", "BurnArmorBoon", "BurnStackBoon", "OmegaZeroBurnBoon", },
+			{ "CastProjectileBoon", "FireballManaSpecialBoon", },
+		},
+})
+
+table.insert(LinkedTraitData.AresCoreTraits, "AresCastBoonYM")
+table.insert(LinkedTraitData.AresSwordTraits, "AresCastBoonYM")
+table.insert(LinkedTraitData.SpecialTraits, "AresCastBoonYM")
+
 ---Aspect of Icarus Suit Fixing Poseidon Weapon Boon
 table.insert( TraitData.PoseidonWeaponBoon.OnEnemyDamagedAction.Args.MultihitProjectileWhitelist, "HarpyFlapFast_YM" )
 table.insert( TraitData.PoseidonWeaponBoon.OnEnemyDamagedAction.Args.MultihitProjectileWhitelist, "HarpyFlapFast2_YM" )
