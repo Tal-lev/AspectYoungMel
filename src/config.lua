@@ -4,7 +4,7 @@ local config = {
 }
 
 local configDesc = { 
-AutoUnlockEverything = "Warning not reversible for the save! Immidiatly unlock all characters and cosmetics of this mod.",
+AutoUnlockEverything = "Warning not reversible for the save! Immidiatly unlock and upgrade all of the mod's aspects.",
 }
 
 return config,configDesc
