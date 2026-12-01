@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Added a config option to immediately unlock and upgrade all of the mod's aspects.
+
 ## [1.0.12] - 2026-11-28
 
 - Torch boons now count for Trait Requirements.
