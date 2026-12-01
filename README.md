@@ -87,7 +87,7 @@ Adds six Chaos trials
 
 ## Config
 
-- AutoUnlockEverything - Immediately unlock and upgrade all aspects of Young Melinoë regardless of the normal conditions. Careful this is irreversible for the save.  
+- AutoUnlockEverything - Immediately unlock and upgrade all aspects of Young Melinoë regardless of the normal conditions. Unlocking the weapon is still required for use. Careful this is irreversible for the save.  
 
 ## Installation
 
