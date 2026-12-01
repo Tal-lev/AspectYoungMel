@@ -85,6 +85,10 @@ Adds six Chaos trials
 - Hestia Cast effect leaks between Special-Cast and regular Cast
 - Ares's Special-Cast effect does not stack with the reflected Special-Cast when using Reflective Cast hammer.
 
+## Config
+
+- AutoUnlockEverything - Immediately unlock and upgrade all aspects of Young Melinoë regardless of the normal conditions. Careful this is irreversible for the save.  
+
 ## Installation
 
 Use r2modman by ebkr from Thunderstore or GitHub.
