@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.13] - 2026-12-01
+
 - Added a config option to immediately unlock and upgrade all of the mod's aspects.
 
 ## [1.0.12] - 2026-11-28
@@ -161,7 +163,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First version of the mod!
 
-[unreleased]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.12...HEAD
+[unreleased]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.13...HEAD
+[1.0.13]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.12...1.0.13
 [1.0.12]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.11...1.0.12
 [1.0.11]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.10...1.0.11
 [1.0.10]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.9...1.0.10
