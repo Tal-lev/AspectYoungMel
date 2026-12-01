@@ -603,6 +603,34 @@ ModUtil.Path.Wrap("CloseBountyBoardScreen",  function(baseFunc, screen, button )
 
 end)
 
+--Config Insta Unlock All Aspects
+modutil.mod.Path.Wrap("DoPatches", function( baseFunc) 
+	if game.GameState ~= nil then
+        if config.AutoUnlockEverything then
+            GameState.WorldUpgrades.WorldUpgradeWeaponUpgradeSystem = true
+            local AspectToUnlock = 
+			{
+				"StaffAspectofYoungMelinoe","DaggerAspectofYoungMelinoe","TorchAspectofYoungMelinoe",
+				"AxeAspectofYoungMelinoe","SkullAspectofYoungMelinoe","SuitAspectofYoungMelinoe",
+
+				"StaffAspectofYoungMelinoe2", "StaffAspectofYoungMelinoe3", "StaffAspectofYoungMelinoe4", "StaffAspectofYoungMelinoe5",
+				"DaggerAspectofYoungMelinoe2", "DaggerAspectofYoungMelinoe3", "DaggerAspectofYoungMelinoe4", "DaggerAspectofYoungMelinoe5",
+				"TorchAspectofYoungMelinoe2", "TorchAspectofYoungMelinoe3", "TorchAspectofYoungMelinoe4", "TorchAspectofYoungMelinoe5",
+				"AxeAspectofYoungMelinoe2", "AxeAspectofYoungMelinoe3", "AxeAspectofYoungMelinoe4", "AxeAspectofYoungMelinoe5",
+				"SkullAspectofYoungMelinoe2", "SkullAspectofYoungMelinoe3", "SkullAspectofYoungMelinoe4", "SkullAspectofYoungMelinoe5",
+				"SuitAspectofYoungMelinoe2", "SuitAspectofYoungMelinoe3", "SuitAspectofYoungMelinoe4", "SuitAspectofYoungMelinoe5",
+			}
+			for _, upgradeName in ipairs ( AspectToUnlock ) do
+				GameState.WeaponsUnlocked[upgradeName] = true
+				UnlockWorldUpgrade( upgradeName )
+            end	
+            print("AspectYoungMel: Permanently unlocked all Aspects !")
+        end
+    end
+	--if CurrentRun
+	return baseFunc()
+end)
+
 -- Steps to create new Aspects
 	-- 1.Adding projectile data
 	-- 2.Adding Effects to default attack with active=false
@@ -1673,6 +1701,14 @@ modutil.once_loaded.game(function()
 
 	--OverwriteTableKeys( TraitSetData.Aspects.AxeRecoveryAspect, ShovelRaiseDeadNecroMel)
 	
+	TraitSetData.Aspects.StaffAspectofYoungMelinoe = StaffAspectofYoungMelinoe
+	TraitSetData.Aspects.DaggerAspectofYoungMelinoe = DaggerAspectofYoungMelinoe
+	TraitSetData.Aspects.TorchAspectofYoungMelinoe = TorchAspectofYoungMelinoe
+	TraitSetData.Aspects.AxeAspectofYoungMelinoe = AxeAspectofYoungMelinoe
+	TraitSetData.Aspects.SkullAspectofYoungMelinoe = SkullAspectofYoungMelinoe
+	TraitSetData.Aspects.SuitAspectofYoungMelinoe = SuitAspectofYoungMelinoe
+
+
 	TraitData.StaffAspectofYoungMelinoe = StaffAspectofYoungMelinoe
 	TraitData.DaggerAspectofYoungMelinoe = DaggerAspectofYoungMelinoe
 	TraitData.TorchAspectofYoungMelinoe = TorchAspectofYoungMelinoe
