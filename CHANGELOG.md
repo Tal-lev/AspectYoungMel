@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fixed crash when the Demeter YM torch special is needed as a requirement.
+
 ## [1.0.13] - 2026-12-01
 
 - Added a config option to immediately unlock and upgrade all of the mod's aspects.
