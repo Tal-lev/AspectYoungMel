@@ -1887,7 +1887,7 @@ table.insert(TraitRequirements.MoneyDamageBoon.OneFromEachSet[2], "PoseidonCastB
 table.insert(LinkedTraitData.DemeterCoreTraits, "DemeterCastBoonYM")
 table.insert(LinkedTraitData.DemeterRootTraits, "DemeterCastBoonYM")
 table.insert(LinkedTraitData.SpecialTraits, "DemeterCastBoonYM")
-table.insert(TraitRequirements.MaxHealthDamageBoon.OneFromEachSet, "DemeterCastBoonYM")
+table.insert(TraitRequirements.MaxHealthDamageBoon.OneFromEachSet[1], "DemeterCastBoonYM")
 
 table.insert(TraitRequirements.StormSpawnBoon.OneFromEachSet[2], "CastNovaBoonYM")
 
