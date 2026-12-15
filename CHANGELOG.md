@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.14] - 2026-12-15
+
 - Fixed crash when the Demeter YM torch special is needed as a requirement.
 
 ## [1.0.13] - 2026-12-01
@@ -165,7 +167,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First version of the mod!
 
-[unreleased]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.13...HEAD
+[unreleased]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.14...HEAD
+[1.0.14]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.13...1.0.14
 [1.0.13]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.12...1.0.13
 [1.0.12]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.11...1.0.12
 [1.0.11]: https://github.com/Tal-lev/AspectYoungMel/compare/1.0.10...1.0.11
